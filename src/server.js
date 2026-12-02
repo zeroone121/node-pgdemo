@@ -1,0 +1,7 @@
+//服务器
+import app from "./app.js"
+const port=process.env.PORT
+app.listen(port,()=>{
+    console.log(`Example app lisening on port ${port}`)
+    console.log(`API docs: http://localhost:${port}/api-docs`)
+})
